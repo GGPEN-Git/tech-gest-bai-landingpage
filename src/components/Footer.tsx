@@ -66,10 +66,13 @@ export function Footer() {
                         </ul>
                     </div> */}
 
-                    <div className="flex items-center">
+            <div className="flex items-center">
+              <div className="bg-white rounded-3xl px-3 py-1 ms-3">
+                  <img src={"/banco_bai-removebg-preview.png"} alt="" width={70} height={"auto"} />
+              </div>
                         <p className="ms-4 font-mono text-blue-300">Powered By </p>
-                        <div className="bg-white rounded-3xl px-3 py-1 ms-3">
-                            <img src={"/GGPEN_LOGO-scaled.png"} alt="" width={70} height={"auto"} />
+                        <div className="bg-black rounded-3xl px-3 py-1 ms-3">
+                            <img src={"/gedae.png"} alt="" width={70} height={"auto"} />
                         </div>
                         {/* <h4 className="font-title font-bold text-lg mb-6">Contactos</h4>
                         <ul className="space-y-4 text-stone-400">

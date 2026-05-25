@@ -86,7 +86,7 @@ export function Impact() {
                         </div>
 
                         <div>
-                            <h3 className="text-2xl font-title font-bold text-stone-900 mb-6">2. Melhoria da Georreferenciação dos POPs</h3>
+                            <h3 className="text-2xl font-title font-bold text-stone-900 mb-6">2. Melhoria da Georreferenciação das agências do BAI</h3>
                             <p className="text-lg text-stone-600 mb-2">
                                 &bull; Optimização de rotas logísticas para carros de valores, ATMs e visitas.
                             </p>
