@@ -11,7 +11,7 @@ export function HowItWorks() {
         },
         {
             icon: MapPin,
-            title: "Melhoria da Georreferenciação das Agência dos BAI",
+            title: "Melhoria da Georreferenciação das Agências do BAI",
             description: "Recolher, validar e recatalogartoda a base geoespacial dos pontos de presença.",
             description_dois: "Criar um golden dataset fiável e integrar validação automática com GEDAE.",
         },
