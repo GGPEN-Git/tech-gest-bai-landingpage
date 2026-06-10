@@ -64,7 +64,7 @@ export function Mission() {
                                 <span className="text-[#16a9d6] font-bold">&bull;</span>
                                 <span>
                                     <span className="font-semibold text-[#143c63]">Expansão:</span> Aumentar a cobertura financeira em
-                                    regiões sem acesso.
+                                    regiões com difícil acesso.
                                 </span>
                             </p>
                             <p className="text-lg text-slate-600 leading-relaxed flex gap-2">
